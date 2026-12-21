@@ -31,10 +31,10 @@ Vengo del testing y del soporte técnico, y ahora también programo. Me gusta en
 
 | Proyecto | Qué demuestra |
 |---|---|
-| [QA-CHALLENGE](https://github.com/claucat/QA-CHALLENGE) | Pruebas de API con **Karate** (alta, consulta, edición y borrado sobre Swagger Petstore) y un script de **Selenium + Python** que navega una web pública. |
-| [MOTOS-ANGULAR](https://github.com/claucat/MOTOS-ANGULAR) | Web en **Angular** con componentes, rutas, un servicio de productos y renderizado en servidor (SSR). |
-| [ChallengeFullstack](https://github.com/claucat/ChallengeFullstack) | App de notas **full stack**: API REST con Node.js + Express + Sequelize y frontend en React + Vite. |
-| [Mi-primera-web](https://github.com/claucat/Mi-primera-web) | Mi primera landing en HTML, CSS y JavaScript. |
+| [QA-CHALLENGE](https://github.com/claudiachvz/QA-CHALLENGE) | Pruebas de API con **Karate** (alta, consulta, edición y borrado sobre Swagger Petstore) y un script de **Selenium + Python** que navega una web pública. |
+| [MOTOS-ANGULAR](https://github.com/claudiachvz/MOTOS-ANGULAR) | Web en **Angular** con componentes, rutas, un servicio de productos y renderizado en servidor (SSR). |
+| [ChallengeFullstack](https://github.com/claudiachvz/ChallengeFullstack) | App de notas **full stack**: API REST con Node.js + Express + Sequelize y frontend en React + Vite. |
+| [Mi-primera-web](https://github.com/claudiachvz/Mi-primera-web) | Mi primera landing en HTML, CSS y JavaScript. |
 
 ### Trabajo en equipo (repositorios privados)
 
