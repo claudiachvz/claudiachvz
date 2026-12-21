@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+  <title>Claudia Chávez Herrera · QA Tester · Madrid</title>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1420"/>
+      <stop offset="1" stop-color="#03060A"/>
+    </linearGradient>
+    <linearGradient id="hielo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#E0F2FE"/>
+      <stop offset="1" stop-color="#9FC0DC"/>
+    </linearGradient>
+    <linearGradient id="barrido" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="niebla" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <filter id="estela" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16 1.2"/></filter>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="neon" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="grano" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.06 0"/>
+    </filter>
+    <pattern id="rejilla" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#9FC0DC" stroke-width="0.5" opacity="0.07"/>
+    </pattern>
+    <clipPath id="marco"><rect width="1280" height="360" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#marco)">
+    <rect width="1280" height="360" fill="url(#base)"/>
+    <rect width="1280" height="360" fill="url(#rejilla)"/>
+
+    <g filter="url(#niebla)">
+      <ellipse cx="60" cy="380" rx="320" ry="170" fill="#DCE8F2" opacity="0.55"/>
+      <ellipse cx="300" cy="300" rx="280" ry="140" fill="#5A7C9E" opacity="0.7"/>
+      <ellipse cx="1180" cy="40" rx="260" ry="150" fill="#28425E" opacity="0.8"/>
+      <ellipse cx="900" cy="200" rx="200" ry="70" fill="#0E7490" opacity="0.45"/>
+    </g>
+
+    <g stroke="#FFFFFF" stroke-linecap="round" fill="none">
+      <line x1="80" y1="118" x2="420" y2="104" stroke-width="1.2" opacity="0.28"/>
+      <line x1="40" y1="232" x2="360" y2="218" stroke-width="0.8" opacity="0.2"/>
+      <line x1="880" y1="250" x2="1220" y2="236" stroke-width="0.8" opacity="0.16"/>
+      <line x1="960" y1="96" x2="1240" y2="84" stroke-width="0.6" opacity="0.14"/>
+    </g>
+
+    <rect x="-400" y="0" width="400" height="360" fill="url(#barrido)">
+      <animate attributeName="x" values="-400;1280" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <g font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="78" letter-spacing="6" text-anchor="middle">
+      <text x="640" y="188" fill="#9FC0DC" opacity="0.22" filter="url(#estela)" transform="translate(-70 0) skewX(-8)">CLAUDIA CHÁVEZ</text>
+      <text x="640" y="188" fill="#CFE2F1" opacity="0.35" filter="url(#estela)" transform="translate(-34 0) skewX(-8)">CLAUDIA CHÁVEZ</text>
+      <text x="640" y="188" fill="url(#hielo)" filter="url(#glow)" transform="skewX(-8) translate(26 0)">CLAUDIA CHÁVEZ</text>
+    </g>
+
+    <g font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" text-anchor="middle" fill="#FFFFFF">
+      <text x="640" y="232" font-size="15" font-weight="500" letter-spacing="9" opacity="0.85">QA TESTER  ·  TEST AUTOMATION  ·  FRONTEND</text>
+      <text x="640" y="316" font-size="11" font-weight="400" letter-spacing="6" opacity="0.5">MADRID  ·  ESPAÑA</text>
+    </g>
+
+    <g transform="translate(640 270)" filter="url(#neon)" stroke="#22D3EE" fill="none" stroke-width="1.6">
+      <line x1="-150" y1="0" x2="-22" y2="0" opacity="0.7"/>
+      <line x1="22" y1="0" x2="150" y2="0" opacity="0.7"/>
+      <circle r="9"/>
+      <line x1="6.5" y1="6.5" x2="14" y2="14" stroke-linecap="round"/>
+      <circle r="2" fill="#22D3EE" stroke="none">
+        <animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <rect width="1280" height="360" filter="url(#grano)"/>
+  </g>
+</svg>
