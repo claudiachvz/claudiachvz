@@ -4,11 +4,13 @@
     <linearGradient id="linea" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE" stop-opacity="0"/><stop offset="0.5" stop-color="#22D3EE"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
     <filter id="niebla" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
     <filter id="neon" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur in="SourceGraphic" stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <clipPath id="m"><rect width="1280" height="120" rx="18"/></clipPath>
+    <linearGradient id="ladosH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0D1117"/><stop offset="0.15" stop-color="#0D1117" stop-opacity="0"/><stop offset="0.85" stop-color="#0D1117" stop-opacity="0"/><stop offset="1" stop-color="#0D1117"/></linearGradient><linearGradient id="ladosV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset="0.3" stop-color="#0D1117" stop-opacity="0"/><stop offset="0.7" stop-color="#0D1117" stop-opacity="0"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
   </defs>
-  <g clip-path="url(#m)">
+  <g>
     <rect width="1280" height="120" fill="url(#base)"/>
     <g filter="url(#niebla)"><ellipse cx="1200" cy="120" rx="260" ry="80" fill="#5A7C9E" opacity="0.6"/><ellipse cx="120" cy="0" rx="220" ry="60" fill="#28425E" opacity="0.8"/></g>
+    <rect width="1280" height="120" fill="url(#ladosH)"/>
+    <rect width="1280" height="120" fill="url(#ladosV)"/>
     <rect x="240" y="46" width="800" height="1.5" fill="url(#linea)" filter="url(#neon)"/>
     <text x="640" y="84" text-anchor="middle" font-family="'Helvetica Neue','Segoe UI',Arial,sans-serif" font-size="12" font-weight="500" letter-spacing="7" fill="#E0F2FE" opacity="0.75">OPEN TO WORK  ·  QA / QA AUTOMATION JUNIOR  ·  MADRID</text>
   </g>
