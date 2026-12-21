@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:0F172A,75:1E3A8A,100:06B6D4&height=200&section=header&text=Claudia%20Ch%C3%A1vez%20Herrera&fontSize=46&fontColor=E0F2FE&fontAlignY=38&desc=QA%20Tester%20%C2%B7%20Test%20Automation%20%C2%B7%20Madrid&descAlignY=60&descSize=17&animation=fadeIn" alt="Claudia Chávez Herrera" />
+  <img src="./assets/banner.svg" width="100%" alt="Claudia Chávez Herrera · QA Tester · Madrid" />
 </p>
 
 <p align="center">
@@ -8,11 +8,11 @@
   </a>
 </p>
 
+<h3 align="center">Conecta conmigo</h3>
 <p align="center">
-  <a href="https://www.linkedin.com/in/claudia-chavez-5b824627a"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
-  <a href="mailto:clauzeherrera@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Disponible-QA%20junior-0F172A?style=for-the-badge&labelColor=0F172A&color=0E7490" alt="Disponible" />
-  <img src="https://img.shields.io/badge/Madrid-h%C3%ADbrido%20%7C%20remoto-0F172A?style=for-the-badge&labelColor=0F172A&color=1E3A8A" alt="Madrid" />
+  <a href="https://www.linkedin.com/in/claudia-chavez-5b824627a" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="44" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="mailto:clauzeherrera@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="44" alt="Email" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/claudiachvz"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="44" alt="GitHub" /></a>
 </p>
 
 ---
@@ -87,8 +87,6 @@ Vengo del testing y del soporte técnico, y ahora también programo. Me gusta en
 - **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)**, IES Barajas, Madrid (en curso).
 - **Ingeniería de Software** (7.º ciclo cursado), Universidad Tecnológica del Perú.
 
-<p align="center"><sub>ABIERTA A OPORTUNIDADES COMO <b>QA / QA AUTOMATION JUNIOR</b> · MADRID · HÍBRIDO O REMOTO</sub></p>
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,30:1E3A8A,65:0F172A,100:020617&height=110&section=footer" alt="footer" />
+  <img src="./assets/footer.svg" width="100%" alt="Open to work · QA / QA Automation junior · Madrid" />
 </p>
