@@ -77,8 +77,7 @@ Vengo del testing y del soporte técnico, y ahora también programo. Me gusta en
 ### ◆ Actividad
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=claudiachvz&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0B1120&title_color=22D3EE&icon_color=38BDF8&text_color=CBD5E1&ring_color=22D3EE" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=claudiachvz&hide_border=true&background=0B1120&ring=22D3EE&fire=38BDF8&currStreakLabel=22D3EE&sideLabels=38BDF8&currStreakNum=E0F2FE&sideNums=E0F2FE&dates=94A3B8&stroke=1E3A8A" alt="GitHub streak" />
+  <img height="180" src="https://streak-stats.demolab.com?user=claudiachvz&hide_border=true&background=0B1120&ring=22D3EE&fire=38BDF8&currStreakLabel=22D3EE&sideLabels=38BDF8&currStreakNum=E0F2FE&sideNums=E0F2FE&dates=94A3B8&stroke=1E3A8A" alt="GitHub streak" />
 </p>
 
 ---
